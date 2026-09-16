@@ -2,3 +2,33 @@
 @tailwind components;
 @tailwind utilities;
 
+@keyframes project-slide-from-right {
+	from {
+		opacity: 0;
+		transform: translateX(2rem);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes project-slide-from-left {
+	from {
+		opacity: 0;
+		transform: translateX(-2rem);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+.project-slide-right {
+	animation: project-slide-from-right 300ms ease-out;
+}
+
+.project-slide-left {
+	animation: project-slide-from-left 300ms ease-out;
+}
+
