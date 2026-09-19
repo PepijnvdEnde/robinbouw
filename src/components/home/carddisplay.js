@@ -2,6 +2,14 @@ import { useState } from "react";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import ProjectCard from "./projectcard";
 
+const theme = {
+  grid: "grid",
+  cardContainer: "w-3/5 my-10 flex place-self-center  flex-col items-center",
+  card: "w-full flex flex-row place-content-center items-center overflow-hidden",
+  indicators: "flex gap-2 mt-4",
+  projectButton: "self-center mx-3 border-2 border-yellow-400 rounded-full p-4 disabled:opacity-50"
+};
+
 function CardDisplay(){
   const projects = [
     <ProjectCard 
@@ -37,16 +45,16 @@ function CardDisplay(){
     };
 
   return (
-    <div class="grid">
-        <div class="w-3/5 flex place-self-center my-10 flex flex-col items-center">
-          <div class="w-full flex flex-row place-content-center items-center overflow-hidden">
-        <button type="button" onClick={showPreviousProject} disabled={projectIndex === 0} aria-label="Vorige project" class="self-center mx-3 border-2 border-yellow-400 rounded-full p-4 disabled:opacity-50"><FaArrowLeft /></button>
-            <div key={projectIndex} class={`project-slide-${slideDirection} flex-1`}>
-              {projects[projectIndex]}
-            </div>
-        <button type="button" onClick={showNextProject} disabled={projectIndex === projects.length - 1} aria-label="Volgende project" class="self-center mx-3 border-2 border-yellow-400 rounded-full p-4 disabled:opacity-50"><FaArrowRight /></button>
+    <div class={theme.grid}>
+      <div class={theme.cardContainer}>
+          <div class={theme.card} >
+            <button type="button" onClick={showPreviousProject} disabled={projectIndex === 0} aria-label="Vorige project" class={theme.projectButton}><FaArrowLeft /></button>
+              <div key={projectIndex} class={`project-slide-${slideDirection} flex-1`}>
+                {projects[projectIndex]}
+              </div>
+            <button type="button" onClick={showNextProject} disabled={projectIndex === projects.length - 1} aria-label="Volgende project" class={theme.projectButton}><FaArrowRight /></button>
           </div>
-          <div class="flex gap-2 mt-4" aria-label="Projecten">
+          <div class={theme.indicators} aria-label="Projecten">
             {projects.map((_, index) => (
               <button
                 key={index}
