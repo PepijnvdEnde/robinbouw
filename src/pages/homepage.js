@@ -1,14 +1,14 @@
 import CardDisplay from '../components/home/carddisplay';
-import Navbar from '../components/navigation/navbar';
+import MoreInfoCard from '../components/home/moreinfocard';
+
 
 function HomePage() {
-  return (
-    <div>
-      <Navbar/>
-      <CardDisplay/>
-
-    </div>
-  );
+    return (
+        <div>
+            <CardDisplay/>
+            <MoreInfoCard/>
+        </div>
+    );
 }
 
 export default HomePage;

@@ -11,21 +11,21 @@ const theme = {
 
 function ProjectCard({projectName, projectDescription, image}) {
     return (
-    <div class={theme.projectCard}>
-        <div class={theme.projectTitle}>
-            <p class={theme.title}>{projectName}</p>
-        </div>
-        <div class={theme.projectInfoContainer}>
-            <div class={theme.projectImageContainer}>
-              <img src={image} class={theme.projectImage} alt="Foto van het project" />
+        <div class={theme.projectCard}>
+            <div class={theme.projectTitle}>
+                <p class={theme.title}>{projectName}</p>
             </div>
-            <div class={theme.projectDescription}>
-                <p class={theme.projectDescriptionText}>Beshrijving</p>
-                <p>{projectDescription}</p>
+            <div class={theme.projectInfoContainer}>
+                <div class={theme.projectImageContainer}>
+                    <img src={image} class={theme.projectImage} alt="Foto van het project" />
+                </div>
+                <div class={theme.projectDescription}>
+                    <p class={theme.projectDescriptionText}>Beshrijving</p>
+                    <p>{projectDescription}</p>
+                s</div>
             </div>
         </div>
-    </div>
-    );
+        );
 }
 
 export default ProjectCard;

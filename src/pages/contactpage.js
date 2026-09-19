@@ -1,13 +1,9 @@
-import Navbar from '../components/navigation/navbar';
-
 function ContactPage() {
-  return (
-    <div>
-      <Navbar/>
-      Contact
-
-    </div>
-  );
+    return (
+        <div>
+            Contact
+        </div>
+    );
 }
 
 export default ContactPage;
