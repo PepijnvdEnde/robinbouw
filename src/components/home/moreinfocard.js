@@ -7,7 +7,7 @@ const theme = {
     text: "text-lg",
     description: "text-gray-400",
     buttonContainer: "flex mb-2",
-    quotationButton: "border-2 border-black bg-yellow-400 p-3 rounded mx-2 hover:bg-yellow-300",
+    quotationButton: "bg-yellow-400 p-3 rounded mx-2 hover:bg-yellow-300",
     button: "border-2 border-yellow-400 p-3 rounded mx-2 hover:border-yellow-300"
 };
 

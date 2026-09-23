@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { FaArrowRight } from "react-icons/fa6";
 
 const theme = {
     page: "",
@@ -8,14 +9,14 @@ const theme = {
     sectionReverse: "grid gap-8 py-12 grid-cols-[1.2fr_0.8fr]",
     sectionTitle: "font-black text-4xl",
     sectionText: "mt-5 max-w-xl text-base leading-8 text-slate-600",
-    button: "inline-flex items-center border-2 border-slate-900 px-5 py-3 font-bold transition  bg-yellow-400 hover:bg-yellow-300",
+    button: "inline-flex items-center   px-5 py-3 font-bold transition  bg-yellow-400 hover:bg-yellow-300",
     values: "order-2 grid gap-5 grid-cols-2 lg:order-1",
-    valueCard: "bg-white p-6 shadow-sm",
+    valueCard: "bg-white p-6 shadow-sm border-2 border-black rounded",
     valueNumber: "text-4xl font-black text-yellow-400",
     valueTitle: "mt-5 text-xl font-bold",
     valueText: "mt-3 leading-7 text-slate-600",
-    featuredValueCard: "border-2 border-black p-6 rounded shadow-sm sm:mt-10",
-    featuredValueNumber: "text-4xl font-black text-yellow-400",
+    featuredValueCard: "bg-yellow-400 p-6 rounded shadow-sm sm:mt-10",
+    featuredValueNumber: "text-4xl font-black",
     featuredValueText: "mt-3 leading-7",
     workContent: "order-1 lg:order-2",
     mapContainer: "min-h-72 overflow-hidden border border-slate-200 bg-white shadow-sm",
@@ -79,7 +80,7 @@ function AboutUsPage() {
 
                 <div class={theme.sectionReverse}>
                      <div class={theme.mapContainer}>
-                        <iframe class={theme.map} title="Locatie van Robin Bouw in Venray" src="https://www.google.com/maps?q=Klaproos+49,+Venray&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <iframe class={theme.map} title="Locatie van Robin Bouw in Venray" src="https://www.google.com/maps?q=Nassauplein+13,+Venray&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                     <div>
                         <p class={theme.eyebrow}>Regio</p>
@@ -94,7 +95,7 @@ function AboutUsPage() {
                         <p class={theme.eyebrow}>Samen bouwen?</p>
                         <h2 class={theme.closingTitle}>Vertel ons over uw plan.</h2>
                     </div>
-                    <Link to="/quotation" class={theme.button}>Vraag een offerte aan <span class={theme.arrow} aria-hidden="true">-&gt;</span></Link>
+                    <Link to="/quotation" class={theme.button}>Vraag een offerte aan <span class={theme.arrow} aria-hidden="true"><FaArrowRight /></span></Link>
                 </div>
             </section>
         </main>

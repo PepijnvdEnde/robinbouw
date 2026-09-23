@@ -23,12 +23,14 @@ function Footer(){
                     <Link class={theme.link} to="/aboutus"><RxDotFilled class={theme.dot}/> Over ons</Link> 
                     <Link class={theme.link} to="/contact"><RxDotFilled class={theme.dot}/> Contact</Link> 
                     <Link class={theme.link} to="/termsandconditions"><RxDotFilled class={theme.dot}/> Algemene voorwaarden</Link>
+                    <Link class={theme.link} to="/quotation"><RxDotFilled class={theme.dot}/> Offerte aanvragen</Link>
                 </div>
                 <div>
                     <p class={theme.contactText}>Contact info</p>
                     <p class={theme.link}><RxDotFilled class={theme.dot}/>Tel: 123456789</p>
                     <p class={theme.link}><RxDotFilled class={theme.dot}/>Email: persoon@topleveldomein.landcode</p>
                     <p class={theme.link}><RxDotFilled class={theme.dot}/>Adress: 123456789</p>
+                    <p class={theme.link}><RxDotFilled class={theme.dot}/>KvK nummer: 123456789</p>
                 </div>
             </div>
             <div class={theme.disclaimerContainer}>
