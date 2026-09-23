@@ -7,7 +7,7 @@ const theme = {
     cardContainer: "w-3/5 my-8 flex place-self-center flex-col items-center",
     card: "w-full flex flex-row place-content-center items-center overflow-hidden",
     indicators: "flex gap-2 mt-4",
-    projectButton: "self-center mx-3 border-2 border-yellow-400 rounded-full p-4 disabled:opacity-50"
+    projectButton: "self-center mx-3 border-2 border-yellow-500 rounded-full p-4 disabled:opacity-50"
 };
 
 function CardDisplay(){
@@ -59,7 +59,7 @@ function CardDisplay(){
                     onClick={() => selectProject(index)}
                     aria-label={`Ga naar project ${index + 1}`}
                     aria-current={projectIndex === index ? "true" : undefined}
-                    class={`h-3 w-3 rounded-full border border-yellow-400 transition-colors ${projectIndex === index ? "bg-yellow-400" : "bg-white"}`}
+                    class={`h-3 w-3 rounded-full border border-yellow-500 transition-colors ${projectIndex === index ? "bg-yellow-500" : "bg-white"}`}
                     />
                 ))}
             </div>

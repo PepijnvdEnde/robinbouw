@@ -5,7 +5,7 @@ import logo from "../../images/Logo2.png";
 const theme = {
     navBar: "border-b-2 border-black h-fit bg-white flex flex-row w-full h-32 sticky top-0 z-10",
     logo: "h-24 m-2 self-center",
-    quotationButton: "text-lg bg-yellow-400 h-fit self-center ml-auto mr-3 p-4 rounded hover:bg-yellow-300 font-bold"
+    quotationButton: "text-lg bg-yellow-500 h-fit self-center ml-auto mr-3 p-4 rounded hover:bg-yellow-400 font-bold"
 };
 
 

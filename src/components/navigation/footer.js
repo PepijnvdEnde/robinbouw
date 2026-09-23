@@ -1,41 +1,57 @@
 import { Link } from "react-router";
 import { RxDotFilled } from "react-icons/rx";
+import logo from "../../images/Logo2.png";
+import { FaPhoneAlt } from "react-icons/fa";
+import { MdOutlineEmail } from "react-icons/md";
+import { IoLocationOutline } from "react-icons/io5";
+import { FaRegBuilding } from "react-icons/fa";
 
 const theme = {
-    footer: "border-t-2 mt-6 border-black w-full pt-2",
-    infoContainer: "flex gap-4 place-content-evenly w-full",
+    footer: "mt-16 w-full border-t-2 border-black",
+    inner: "mx-auto max-w-6xl py-12 px-8",
+    infoContainer: "grid gap-10 grid-cols-[1fr_1fr_1.3fr]",
+    brandContainer: "max-w-xs self-center",
+    sectionTitle: "mb-4 text-sm font-bold uppercase text-yellow-500",
     linkContainer: "flex flex-col",
-    contactText: "font-bold",
-    link: "flex",
-    dot: "text-yellow-400 self-center",
-    disclaimerContainer: "flex place-content-center gap-3 text-gray-400",
-    property: "",
-    developer: "underline"
+    link: "flex w-fit items-center py-1 transition hover:text-yellow-500",
+    dot: "mr-1 text-yellow-500",
+    contactContainer: "",
+    contactLine: "py-1 flex gap-2 items-center",
+    disclaimerContainer: "mt-3 flex flex-row gap-2 border-t border-slate-800 pt-6 text-sm text-slate-500 justify-between",
+    developer: "underline transition hover:text-yellow-500",
 };
 
 
 function Footer(){
     return (
         <footer class={theme.footer}>
-            <div class={theme.infoContainer}>
-                <div class={theme.linkContainer}>
+            <div class={theme.inner}>
+                <div class={theme.infoContainer}>
+                    <div class={theme.brandContainer}>
+                        <img src={logo} class={theme.logo} alt="Robin Bouw logo" />
+                    </div>
+                    <div>
+                        <p class={theme.sectionTitle}>Navigatie</p>
+                        <div class={theme.linkContainer}>
                     <Link class={theme.link} to="/"><RxDotFilled class={theme.dot}/> Home</Link>
-                    <Link class={theme.link} to="/overons"><RxDotFilled class={theme.dot}/> Over ons</Link> 
+                    <Link class={theme.link} to="/aboutus"><RxDotFilled class={theme.dot}/> Over ons</Link> 
                     <Link class={theme.link} to="/contact"><RxDotFilled class={theme.dot}/> Contact</Link> 
-                    <Link class={theme.link} to="/algemenevoorwaarden"><RxDotFilled class={theme.dot}/> Algemene voorwaarden</Link>
-                    <Link class={theme.link} to="/offerte"><RxDotFilled class={theme.dot}/> Offerte aanvragen</Link>
+                    <Link class={theme.link} to="/termsandconditions"><RxDotFilled class={theme.dot}/> Algemene voorwaarden</Link>
+                    <Link class={theme.link} to="/quotation"><RxDotFilled class={theme.dot}/> Offerte aanvragen</Link>
+                        </div>
+                    </div>
+                    <div class={theme.contactContainer}>
+                        <p class={theme.sectionTitle}>Contact</p>
+                        <p class={theme.contactLine}><FaPhoneAlt class={theme.dot}/> Tel: 123456789</p>
+                        <p class={theme.contactLine}><MdOutlineEmail class={theme.dot}/> Email: persoon@topleveldomein.landcode</p>
+                        <p class={theme.contactLine}><IoLocationOutline class={theme.dot}/> Adres: Klaproos 49, Venray</p>
+                        <p class={theme.contactLine}><FaRegBuilding class={theme.dot}/> KvK nummer: 123456789</p>
+                    </div>
                 </div>
-                <div>
-                    <p class={theme.contactText}>Contact info</p>
-                    <p class={theme.link}><RxDotFilled class={theme.dot}/>Tel: 123456789</p>
-                    <p class={theme.link}><RxDotFilled class={theme.dot}/>Email: persoon@topleveldomein.landcode</p>
-                    <p class={theme.link}><RxDotFilled class={theme.dot}/>Adress: 123456789</p>
-                    <p class={theme.link}><RxDotFilled class={theme.dot}/>KvK nummer: 123456789</p>
+                <div class={theme.disclaimerContainer}>
+                    <p>Eigendom van RobinBouw</p>
+                    <p >Gemaakt door <a class={theme.developer} href="https://www.linkedin.com/in/pepijn-van-den-ende">Pepijn van den Ende</a></p>
                 </div>
-            </div>
-            <div class={theme.disclaimerContainer}>
-                <p class={theme.property}>Eigendom van RobinBouw</p>
-                <p class={theme.developer}>Gemaakt door <a href="https://www.linkedin.com/in/pepijn-van-den-ende">Pepijn van den Ende</a></p>
             </div>
         </footer>
     );
