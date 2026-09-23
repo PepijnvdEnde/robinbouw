@@ -95,7 +95,7 @@ function AboutUsPage() {
                         <p class={theme.eyebrow}>Samen bouwen?</p>
                         <h2 class={theme.closingTitle}>Vertel ons over uw plan.</h2>
                     </div>
-                    <Link to="/quotation" class={theme.button}>Vraag een offerte aan <span class={theme.arrow} aria-hidden="true"><FaArrowRight /></span></Link>
+                    <Link to="/offerte" class={theme.button}>Vraag een offerte aan <span class={theme.arrow} aria-hidden="true"><FaArrowRight /></span></Link>
                 </div>
             </section>
         </main>

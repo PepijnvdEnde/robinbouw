@@ -14,10 +14,10 @@ ReactDOM.createRoot(root).render(
     <BrowserRouter>
         <Routes>
             <Route path="/" element={<Page><HomePage /></Page>} />
-            <Route path="/aboutus" element={<Page><AboutUsPage /></Page>} />
+            <Route path="/overons" element={<Page><AboutUsPage /></Page>} />
             <Route path="/contact" element={<Page><ContactPage /></Page>} />
-            <Route path="/termsandconditions" element={<Page><TermsAndConditionsPage /></Page>} />
-            <Route path="/quotation" element={<Page><QuotationPage /></Page>} />
+            <Route path="/algemenevoorwaarden" element={<Page><TermsAndConditionsPage /></Page>} />
+            <Route path="/offerte" element={<Page><QuotationPage /></Page>} />
         </Routes>
     </BrowserRouter>,
 );

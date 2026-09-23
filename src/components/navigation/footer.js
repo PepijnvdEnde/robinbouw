@@ -20,10 +20,10 @@ function Footer(){
             <div class={theme.infoContainer}>
                 <div class={theme.linkContainer}>
                     <Link class={theme.link} to="/"><RxDotFilled class={theme.dot}/> Home</Link>
-                    <Link class={theme.link} to="/aboutus"><RxDotFilled class={theme.dot}/> Over ons</Link> 
+                    <Link class={theme.link} to="/overons"><RxDotFilled class={theme.dot}/> Over ons</Link> 
                     <Link class={theme.link} to="/contact"><RxDotFilled class={theme.dot}/> Contact</Link> 
-                    <Link class={theme.link} to="/termsandconditions"><RxDotFilled class={theme.dot}/> Algemene voorwaarden</Link>
-                    <Link class={theme.link} to="/quotation"><RxDotFilled class={theme.dot}/> Offerte aanvragen</Link>
+                    <Link class={theme.link} to="/algemenevoorwaarden"><RxDotFilled class={theme.dot}/> Algemene voorwaarden</Link>
+                    <Link class={theme.link} to="/offerte"><RxDotFilled class={theme.dot}/> Offerte aanvragen</Link>
                 </div>
                 <div>
                     <p class={theme.contactText}>Contact info</p>

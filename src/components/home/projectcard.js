@@ -1,5 +1,5 @@
 const theme = {
-    projectCard: "border-2 border-black rounded p-2",
+    projectCard: "rounded p-2",
     projectTitle: "top-1 h-min w-full shrink",
     title:"text-lg font-bold mx-5",
     projectInfoContainer: "flex w-full h-ful",
