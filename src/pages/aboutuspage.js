@@ -1,24 +1,103 @@
-const theme = {
-    container: "grid w-full mt-4",
-    textContainer: "w-4/5 grid place-self-center",
-    header: "text-lg font-bold",
-    image: "w-full",
-    introContainer: "grid grid-cols-2", 
-    introText: "ml-20"
-};
+import { Link } from 'react-router';
 
+const theme = {
+    page: "bg-stone-50 text-slate-900",
+    content: "mx-auto max-w-6xl px-5 py-10",
+    eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-400",
+    section: "grid gap-8 py-12 grid-cols-[0.8fr_1.2fr]",
+    sectionReverse: "grid gap-8 py-12 grid-cols-[1.2fr_0.8fr]",
+    sectionTitle: "font-black text-4xl",
+    sectionText: "mt-5 max-w-xl text-base leading-8 text-slate-600",
+    button: "inline-flex items-center border-2 border-slate-900 px-5 py-3 font-bold transition  bg-yellow-400 hover:bg-yellow-300",
+    values: "order-2 grid gap-5 grid-cols-2 lg:order-1",
+    valueCard: "bg-white p-6 shadow-sm",
+    valueNumber: "text-4xl font-black text-yellow-400",
+    valueTitle: "mt-5 text-xl font-bold",
+    valueText: "mt-3 leading-7 text-slate-600",
+    featuredValueCard: "border-2 border-black p-6 rounded shadow-sm sm:mt-10",
+    featuredValueNumber: "text-4xl font-black text-yellow-400",
+    featuredValueText: "mt-3 leading-7",
+    workContent: "order-1 lg:order-2",
+    mapContainer: "min-h-72 overflow-hidden border border-slate-200 bg-white shadow-sm",
+    map: "h-72 w-full border-0",
+    imageContainer: "flex gap-2 flex-wrap w-full justify-center p-3",
+    image: "basis-1/3 bg-blue-100 max-w-80",
+    closing: "flex gap-6 py-12 flex-row items-center justify-between ",
+    closingTitle: "text-3xl font-black sm:text-4xl",
+    arrow: "ml-3",
+};
 
 function AboutUsPage() {
     return (
-        <div class={theme.container}>
-            <div class={theme.textContainer}>
-                <p class={theme.header}>Over ons</p>
-                <div class={theme.introContainer}>
-                    <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
-                    <p class={theme.introText}>beschijving van jezelf.</p>
+        <main class={theme.page}>
+            <section class={theme.content}>
+                <div class={theme.firstSection}>
+                    <div>
+                        <p class={theme.eyebrow}>Over jezelf</p>
+                        <h2 class={theme.sectionTitle}>Titel</h2>
+                    </div>
+                    <div>
+                        <p class={theme.sectionText}>Wie wij zijn</p>
+                    </div>
                 </div>
-            </div>
-        </div>
+
+                <div class={theme.sectionReverse}>
+                    <div class={theme.values}>
+                        <div class={theme.valueCard}>
+                            <p class={theme.valueNumber}>01</p>
+                            <h3 class={theme.valueTitle}>Waarde 1</h3>
+                            <p class={theme.valueText}>Beschijving</p>
+                        </div>
+                        <div class={theme.featuredValueCard}>
+                            <p class={theme.featuredValueNumber}>02</p>
+                            <h3 class={theme.valueTitle}>Waarde 2</h3>
+                            <p class={theme.featuredValueText}>Beschijving</p>
+                        </div>
+                    </div>
+                    <div class={theme.workContent}>
+                        <p class={theme.eyebrow}>Over het bedrijf</p>
+                        <h2 class={theme.sectionTitle}>Titel</h2>
+                        <p class={theme.sectionText}>Beschijving</p>
+                    </div>
+                </div>
+
+                <div>
+                    <div>
+                        <p class={theme.eyebrow}>Foto's</p>
+                        <h2 class={theme.sectionTitle}>Titel</h2>
+                        <div class={theme.imageContainer}>
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+                            <img src="https://placehold.co/1920x1080" class={theme.image} alt="Foto van het project" />
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class={theme.sectionReverse}>
+                     <div class={theme.mapContainer}>
+                        <iframe class={theme.map} title="Locatie van Robin Bouw in Venray" src="https://www.google.com/maps?q=Klaproos+49,+Venray&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div>
+                        <p class={theme.eyebrow}>Regio</p>
+                        <h2 class={theme.sectionTitle}>Titel</h2>
+                        <p class={theme.sectionText}>Beshrijving</p>
+                    </div>
+                   
+                </div>
+
+                <div class={theme.closing}>
+                    <div>
+                        <p class={theme.eyebrow}>Samen bouwen?</p>
+                        <h2 class={theme.closingTitle}>Vertel ons over uw plan.</h2>
+                    </div>
+                    <Link to="/quotation" class={theme.button}>Vraag een offerte aan <span class={theme.arrow} aria-hidden="true">-&gt;</span></Link>
+                </div>
+            </section>
+        </main>
     );
 }
 
