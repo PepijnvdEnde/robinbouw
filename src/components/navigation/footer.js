@@ -8,7 +8,7 @@ import { FaRegBuilding } from "react-icons/fa";
 
 const theme = {
     footer: "mt-16 w-full border-t-2 border-black",
-    inner: "mx-auto max-w-6xl py-12 px-8",
+    inner: "mx-auto max-w-6xl py-6 px-8",
     infoContainer: "grid gap-10 grid-cols-[1fr_1fr_1.3fr]",
     brandContainer: "max-w-xs self-center",
     sectionTitle: "mb-4 text-sm font-bold uppercase text-yellow-500",
