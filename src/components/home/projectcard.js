@@ -22,7 +22,7 @@ function ProjectCard({projectName, projectDescription, image}) {
                 <div class={theme.projectDescription}>
                     <p class={theme.projectDescriptionText}>Beshrijving</p>
                     <p>{projectDescription}</p>
-                s</div>
+                </div>
             </div>
         </div>
         );

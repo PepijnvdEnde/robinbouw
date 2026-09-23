@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 
 const theme = {
-    page: "bg-stone-50 text-slate-900",
+    page: "",
     content: "mx-auto max-w-6xl px-5 py-10",
     eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-400",
     section: "grid gap-8 py-12 grid-cols-[0.8fr_1.2fr]",
