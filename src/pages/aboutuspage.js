@@ -5,7 +5,6 @@ const theme = {
     page: "",
     content: "mx-auto max-w-6xl px-5 py-10",
     eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-500",
-    section: "grid gap-8 py-12 grid-cols-2",
     sectionReverse: "grid gap-8 py-12 grid-cols-2",
     sectionTitle: "font-black text-4xl",
     sectionText: "mt-5 max-w-xl text-base leading-8 text-slate-600",
@@ -34,8 +33,8 @@ function AboutUsPage() {
             <section class={theme.content}>
                 <div class={theme.firstSection}>
                     <div>
-                        <p class={theme.eyebrow}>Over jezelf</p>
-                        <h2 class={theme.sectionTitle}>Titel</h2>
+                        <p class={theme.eyebrow}>Over ons</p>
+                        <h2 class={theme.sectionTitle}>Robin Cup</h2>
                     </div>
                     <div>
                         <p class={theme.sectionText}>Wie wij zijn</p>
@@ -57,7 +56,7 @@ function AboutUsPage() {
                     </div>
                     <div class={theme.workContent}>
                         <p class={theme.eyebrow}>Over het bedrijf</p>
-                        <h2 class={theme.sectionTitle}>Titel</h2>
+                        <h2 class={theme.sectionTitle}>RobinBouw</h2>
                         <p class={theme.sectionText}>Beschijving</p>
                     </div>
                 </div>
@@ -80,7 +79,11 @@ function AboutUsPage() {
 
                 <div class={theme.sectionReverse}>
                      <div class={theme.mapContainer}>
-                        <iframe class={theme.map} title="Locatie van Robin Bouw in Venray" src="https://www.google.com/maps?q=Nassauplein+13,+Venray&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <iframe class={theme.map} 
+                            title="Locatie van Robin Bouw in Venray" 
+                            src="https://www.google.com/maps?q=Nassauplein+13,+Venray&z=14&output=embed" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                     <div>
                         <p class={theme.eyebrow}>Regio</p>
