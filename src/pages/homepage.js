@@ -1,12 +1,18 @@
 import CardDisplay from '../components/home/carddisplay';
 import MoreInfoCard from '../components/home/moreinfocard';
 
+const theme = {
+    page: "",
+    container: "mx-auto grid max-w-6xl gap-10 px-5 pt-6",
+}
 
 function HomePage() {
     return (
-        <div>
-            <CardDisplay/>
-            <MoreInfoCard/>
+        <div class={theme.page}>
+            <div class={theme.container}>
+                <CardDisplay/>
+                <MoreInfoCard/>
+            </div>
         </div>
     );
 }

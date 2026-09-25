@@ -2,8 +2,8 @@ import { Link } from "react-router";
 
 const theme = {
     grid: "grid",
-    cardContainer: "w-1/3 flex place-self-center flex-col items-center p-2",
-    textContainer: "my-5" ,
+    cardContainer: "flex place-self-center flex-col items-center p-2",
+    textContainer: "mb-5" ,
     text: "text-lg",
     description: "text-gray-400",
     buttonContainer: "flex mb-2",

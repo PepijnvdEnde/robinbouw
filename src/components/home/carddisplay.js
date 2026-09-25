@@ -3,10 +3,10 @@ import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import ProjectCard from "./projectcard";
 
 const theme = {
-    grid: "grid",
-    cardContainer: "w-3/5 my-8 flex place-self-center flex-col items-center",
+    grid: "grid w-full",
+    cardContainer: "flex flex-col items-center",
     card: "w-full flex flex-row place-content-center items-center overflow-hidden",
-    indicators: "flex gap-2 mt-4",
+    indicators: "flex gap-2",
     projectButton: "self-center mx-3 border-2 border-yellow-500 rounded-full p-4 disabled:opacity-50"
 };
 

@@ -1,14 +1,14 @@
 const theme = {
     page: "",
-    container: "mx-auto grid max-w-6xl gap-10 px-5 py-12 sm:px-8 lg:grid-cols-2 lg:px-10 lg:py-20",
+    container: "mx-auto grid max-w-6xl gap-10 py-6 grid-cols-2 px-8 ",
     eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-500",
-    title: "text-4xl font-black leading-tight ",
-    intro: "mt-5 max-w-xl text-lg leading-8 ",
+    title: "text-4xl font-black leading-tight",
+    intro: "mt-5 max-w-xl text-lg leading-8",
     details: "mt-10 border-t border-slate-200 pt-1",
     detail: "border-b border-slate-200 pb-2",
     detailLabel: "text-sm font-bold uppercase text-yellow-500 mt-2",
     detailValue: "mt-1 text-lg",
-    form: "bg-white p-6 shadow-sm sm:p-8",
+    form: "bg-white p-6 shadow-sm",
     formTitle: "text-2xl font-black",
     fieldGroup: "mt-5",
     label: "mb-2 block text-sm font-bold",
@@ -23,7 +23,7 @@ function ContactPage() {
             <div class={theme.container}>
                 <section>
                     <p class={theme.eyebrow}>Contact</p>
-                    <h1 class={theme.title}>Samen aan de slag?</h1>
+                    <h1 class={theme.title}>Titel</h1>
                     <p class={theme.intro}>
                         Beschijving
                     </p>

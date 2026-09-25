@@ -7,6 +7,7 @@ import ContactPage from './pages/contactpage';
 import TermsAndConditionsPage from './pages/termsandconditionspage';
 import QuotationPage from './pages/quotationpage';
 import Page from './pages/page';
+import TestPage from './pages/testpage';
 
 const root = document.getElementById("root");
 
@@ -18,6 +19,7 @@ ReactDOM.createRoot(root).render(
             <Route path="/contact" element={<Page><ContactPage /></Page>} />
             <Route path="/algemenevoorwaarden" element={<Page><TermsAndConditionsPage /></Page>} />
             <Route path="/offerte" element={<Page><QuotationPage /></Page>} />
+            <Route path="/test" element={<Page><TestPage /></Page>} />
         </Routes>
     </BrowserRouter>,
 );

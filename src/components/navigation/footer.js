@@ -5,12 +5,13 @@ import { FaPhoneAlt } from "react-icons/fa";
 import { MdOutlineEmail } from "react-icons/md";
 import { IoLocationOutline } from "react-icons/io5";
 import { FaRegBuilding } from "react-icons/fa";
+import { CiBank } from "react-icons/ci";
 
 const theme = {
     footer: "mt-16 w-full border-t-2 border-black",
     inner: "mx-auto max-w-6xl py-6 px-8",
-    infoContainer: "grid gap-10 grid-cols-[1fr_1fr_1.3fr]",
-    brandContainer: "max-w-xs self-center",
+    infoContainer: "grid gap-10 grid-cols-3",
+    brandContainer: "self-center",
     sectionTitle: "mb-4 text-sm font-bold uppercase text-yellow-500",
     linkContainer: "flex flex-col",
     link: "flex w-fit items-center py-1 transition hover:text-yellow-500",
@@ -44,8 +45,9 @@ function Footer(){
                         <p class={theme.sectionTitle}>Contact</p>
                         <p class={theme.contactLine}><FaPhoneAlt class={theme.dot}/> Tel: 123456789</p>
                         <p class={theme.contactLine}><MdOutlineEmail class={theme.dot}/> Email: persoon@topleveldomein.landcode</p>
-                        <p class={theme.contactLine}><IoLocationOutline class={theme.dot}/> Adres: Klaproos 49, Venray</p>
+                        <p class={theme.contactLine}><IoLocationOutline class={theme.dot}/> Adres: Nassauplein 13, Venray</p>
                         <p class={theme.contactLine}><FaRegBuilding class={theme.dot}/> KvK nummer: 123456789</p>
+                        <p class={theme.contactLine}><CiBank class={theme.dot}/> IBan nummer: 123456789</p>
                     </div>
                 </div>
                 <div class={theme.disclaimerContainer}>
