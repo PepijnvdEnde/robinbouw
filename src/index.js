@@ -12,7 +12,7 @@ import TestPage from './pages/testpage';
 const root = document.getElementById("root");
 
 ReactDOM.createRoot(root).render(
-    <BrowserRouter>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
         <Routes>
             <Route path="/" element={<Page><HomePage /></Page>} />
             <Route path="/overons" element={<Page><AboutUsPage /></Page>} />
