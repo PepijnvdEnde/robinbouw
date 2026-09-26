@@ -1,7 +1,7 @@
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import HomePage from './pages/homepage';
-import { BrowserRouter, Routes, Route } from "react-router";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router";
 import AboutUsPage from './pages/aboutuspage';
 import ContactPage from './pages/contactpage';
 import TermsAndConditionsPage from './pages/termsandconditionspage';
@@ -20,6 +20,7 @@ ReactDOM.createRoot(root).render(
             <Route path="/algemenevoorwaarden" element={<Page><TermsAndConditionsPage /></Page>} />
             <Route path="/offerte" element={<Page><QuotationPage /></Page>} />
             <Route path="/test" element={<Page><TestPage /></Page>} />
+            <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
     </BrowserRouter>,
 );

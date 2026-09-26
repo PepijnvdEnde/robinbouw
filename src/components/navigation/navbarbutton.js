@@ -6,7 +6,7 @@ const theme = {
 
 function NavbarButton({ to, text }) {
     return (
-        <Link to={to}  class={theme.button}>{text}</Link>
+        <Link to={to} class={theme.button}>{text}</Link>
     );
 }
 
