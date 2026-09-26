@@ -1,5 +1,6 @@
 import CardDisplay from '../components/home/carddisplay';
 import MoreInfoCard from '../components/home/moreinfocard';
+import Reviews from '../components/home/reviews';
 
 const theme = {
     page: "",
@@ -11,6 +12,7 @@ function HomePage() {
         <div class={theme.page}>
             <div class={theme.container}>
                 <CardDisplay/>
+                <Reviews />
                 <MoreInfoCard/>
             </div>
         </div>

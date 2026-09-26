@@ -24,7 +24,7 @@ const theme = {
 function ContactPage() {
     const [status, setStatus] = useState('');
 
-    function sendEmail(e) {
+    const sendEmail = (e) => {
         e.preventDefault();
         const form = e.currentTarget;
         setStatus('Bericht wordt verstuurd...');
