@@ -7,7 +7,7 @@ const theme = {
     cardContainer: "flex flex-col items-center",
     card: "w-full flex flex-row place-content-center items-center overflow-hidden",
     indicators: "flex gap-2",
-    projectButton: "self-center mx-3 border-2 border-yellow-500 rounded-full p-4 disabled:opacity-50"
+    projectButton: "bg-white self-center mx-3 border-2 border-yellow-500 rounded-full p-4 disabled:opacity-50"
 };
 
 function CardDisplay(){

@@ -3,7 +3,7 @@ import Navbar from '../components/navigation/navbar';
 
 const theme = {
     page:"flex min-h-screen flex-col",
-    body: "flex-1"
+    body: "flex-1 bg-slate-100"
 };
 
 function Page({children}){

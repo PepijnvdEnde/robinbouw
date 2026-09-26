@@ -3,7 +3,7 @@ const theme = {
     container: "mx-auto grid max-w-6xl gap-10 py-6 px-8",
     eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-500",
     title: "text-4xl font-black leading-tight",
-    form: "bg-white px-8",
+    form: "bg-white px-8 py-4 rounded",
     fieldGroup: "mt-4",
     label: "mb-2 block text-sm font-bold",
     input: "w-full border border-slate-300 px-4 py-3 outline-none transition focus:border-yellow-600 focus:ring-2 focus:ring-yellow-300",
@@ -21,7 +21,9 @@ function QuotationPage() {
                 <section>
                     <p class={theme.eyebrow}>Offerte aanvragen</p>
                     <h1 class={theme.title}>Vraag uw offerte aan</h1>
-                    <form class={theme.form}>
+                    <form class={theme.form}
+                        action="https://formspree.io/f/xwlpnjoz"
+                        method="POST">
                         <div class={theme.fieldGroup}>
                             <label class={theme.label} for="name">Wat is uw naam?</label>
                             <input class={theme.input} id="name" name="name" type="text" placeholder="Naam" required />

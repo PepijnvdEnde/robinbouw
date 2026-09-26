@@ -3,7 +3,7 @@ import MoreInfoCard from '../components/home/moreinfocard';
 
 const theme = {
     page: "",
-    container: "mx-auto grid max-w-6xl gap-10 px-5 pt-6",
+    container: "mx-auto grid max-w-6xl gap-10 px-5 py-6",
 }
 
 function HomePage() {
