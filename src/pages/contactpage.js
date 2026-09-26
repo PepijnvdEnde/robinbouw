@@ -18,7 +18,7 @@ const theme = {
     input: "w-full border border-slate-300 px-4 py-3 outline-none transition focus:border-yellow-600 focus:ring-2 focus:ring-yellow-200",
     textarea: "h-36 w-full resize-y border border-slate-300 px-4 py-3 outline-none transition focus:border-yellow-600 focus:ring-2 focus:ring-yellow-200",
     submit: "mt-6 bg-yellow-500 px-5 py-3 font-bold text-slate-950 transition hover:bg-yellow-300",
-    status: "mt-4 text-sm font-bold",
+    status: "text-md font-bold text-yellow-500 py-2",
 };
 
 function ContactPage() {
@@ -30,7 +30,7 @@ function ContactPage() {
         setStatus('Bericht wordt verstuurd...');
 
         emailjs.send(
-            'service_m7zoyap',
+            'service_m7zoyap', //verander dit naar de email van robinbouw 
             'template_x61168r',
             {
                 from_name: e.currentTarget.from_name.value,
@@ -43,7 +43,7 @@ function ContactPage() {
         )
         .then(
             (result) => {
-                setStatus('Je bericht is verstuurd. We nemen zo snel mogelijk contact met je op.');
+                setStatus('Je bericht is verstuurd.');
                 form.reset();
             },
             (error) => {
@@ -93,7 +93,6 @@ function ContactPage() {
                         <label class={theme.label} for="message">Bericht</label>
                         <textarea class={theme.textarea} id="message" name="html_message" required></textarea>
                     </div>
-                    <input type="hidden" name="_subject" value="Nieuw contactbericht via Robin Bouw" />
                     <button class={theme.submit} type="submit">Bericht versturen</button>
                     {status && <p class={theme.status} aria-live="polite">{status}</p>}
                 </form>
