@@ -1,21 +1,14 @@
 import { FaStar, FaStarHalfAlt, FaRegStar } from "react-icons/fa";
 
 const theme = {
-    container: "flex gap-4 ",
-    review: "rounded border border-gray-200 p-4 basis-1/3",
+    review: "review-card rounded border border-yellow-500 p-4 bg-white",
     author: "font-bold",
     starContainer: "flex text-yellow-500",
     star: " ",
 };
 
-function Reviews() {
-    const reviews = [
-        { id: 1, text: "pretty good innit", author: "steve jobs", rating: 1},
-        { id: 2, text: "pretty good innit", author: "steve jobs", rating: 2.5 },
-        { id: 3, text: "pretty good innit", author: "steve jobs", rating: 5 },
-    ];
-
-    if (reviews.length === 0) return null;
+function ReviewCard({ review }) {
+ 
     
     const getRating = (rating) => {
         return (
@@ -38,18 +31,12 @@ function Reviews() {
     };
 
     return (
-        <section aria-label="Reviews" class={theme.container}>
-            {reviews.map((review) => (
-                <article key={review.id} class={theme.review}>
-                    
-                         {getRating(review.rating)}  
-                    
-                    <p>{review.text}</p>
-                    {review.author && <p class={theme.author}>{review.author}</p>}
-                </article>
-            ))}
-        </section>
+        <article className={theme.review}>
+            {getRating(review.rating)}  
+            <p>{review.text}</p>
+            {review.author && <p class={theme.author}>{review.author}</p>}
+        </article>
     );
 }
 
-export default Reviews;
+export default ReviewCard;
