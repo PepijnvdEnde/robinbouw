@@ -69,8 +69,11 @@ function ContactPage() {
                             <p class={theme.detailLabel}>Telefoon nummer</p>
                             <p class={theme.detailValue}>+31 6 12345678</p>
                       
+                            <p class={theme.detailLabel}>Email</p>
+                            <p class={theme.detailValue}>Info@robinbouw.nl</p>
+
                             <p class={theme.detailLabel}>KvK nummer</p>
-                            <p class={theme.detailValue}>123456789</p>
+                            <p class={theme.detailValue}>42016183</p>
                      
                             <p class={theme.detailLabel}>IBan nummer</p>
                             <p class={theme.detailValue}>123456789</p>

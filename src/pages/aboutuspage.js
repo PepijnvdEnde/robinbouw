@@ -7,7 +7,7 @@ const theme = {
     eyebrow: "mb-4 text-sm font-bold uppercase text-yellow-500",
     sectionReverse: "grid gap-8 py-12 grid-cols-2",
     sectionTitle: "font-black text-4xl",
-    sectionText: "mt-5 max-w-xl text-base leading-8 text-slate-600",
+    sectionText: "mt-5 max-w-xl text-base leading-8 text-slate-700",
     button: "inline-flex items-center px-5 py-3 font-bold transition bg-yellow-500 hover:bg-yellow-300",
     values: "grid gap-5 grid-cols-2 order-1",
     valueCard: "bg-white p-6 shadow-sm border-2 border-black rounded",
@@ -37,7 +37,9 @@ function AboutUsPage() {
                         <h2 class={theme.sectionTitle}>Robin Cup</h2>
                     </div>
                     <div>
-                        <p class={theme.sectionText}>Wie wij zijn</p>
+                        <p class={theme.sectionText}>
+                            Ik ben Robin Cup. Een jonge ondernemer. Ik ben graag bezig met het helpen van mensen. Ik heb een bouwkundige achtergrond en combineer dit middels dit bedrijf.
+                        </p>
                     </div>
                 </div>
 
@@ -45,13 +47,17 @@ function AboutUsPage() {
                     <div class={theme.values}>
                         <div class={theme.valueCard}>
                             <p class={theme.valueNumber}>01</p>
-                            <h3 class={theme.valueTitle}>Waarde 1</h3>
-                            <p class={theme.valueText}>Beschijving</p>
+                            <h3 class={theme.valueTitle}>Flexibiliteit</h3>
+                            <p class={theme.valueText}>
+                                Ik denk graag met u mee en pas mij aan uw wensen en planning aan, van de eerste afspraak tot de uitvoering van de werkzaamheden.
+                            </p>
                         </div>
                         <div class={theme.featuredValueCard}>
                             <p class={theme.featuredValueNumber}>02</p>
-                            <h3 class={theme.valueTitle}>Waarde 2</h3>
-                            <p class={theme.featuredValueText}>Beschijving</p>
+                            <h3 class={theme.valueTitle}>Klantvriendelijkheid</h3>
+                            <p class={theme.featuredValueText}>
+                                Ik luister naar uw wensen en zorg voor duidelijke communicatie en een prettige samenwerking.
+                            </p>
                         </div>
                     </div>
                     <div class={theme.workContent}>
