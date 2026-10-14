@@ -44,9 +44,9 @@ function Footer(){
                     <div class={theme.contactContainer}>
                         <p class={theme.sectionTitle}>Contact</p>
                         <p class={theme.contactLine}><FaPhoneAlt class={theme.dot}/> Tel: 123456789</p>
-                        <p class={theme.contactLine}><MdOutlineEmail class={theme.dot}/> Email: persoon@topleveldomein.landcode</p>
+                        <p class={theme.contactLine}><MdOutlineEmail class={theme.dot}/> Email: Info@robinbouw.nl</p>
                         <p class={theme.contactLine}><IoLocationOutline class={theme.dot}/> Adres: Nassauplein 13, Venray</p>
-                        <p class={theme.contactLine}><FaRegBuilding class={theme.dot}/> KvK nummer: 123456789</p>
+                        <p class={theme.contactLine}><FaRegBuilding class={theme.dot}/> KvK nummer: 42016183</p>
                         <p class={theme.contactLine}><CiBank class={theme.dot}/> IBan nummer: 123456789</p>
                     </div>
                 </div>
